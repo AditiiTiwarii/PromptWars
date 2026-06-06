@@ -1,9 +1,9 @@
 {
-  "name": "mindease",
+  "name": "wellmind",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "MindEase — a mental wellness tracker that helps students monitor mood, identify stress triggers, reflect, and receive personalized, AI-assisted wellness support through exam season.",
+  "description": "WellMind — a mental wellness tracker that helps students monitor mood, identify stress triggers, reflect, and receive personalized, AI-assisted wellness support through exam season.",
   "engines": {
     "node": ">=18.18"
   },
@@ -19,6 +19,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.68.0",
+    "@google/generative-ai": "^0.24.1",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
     "zod": "^3.25.76"

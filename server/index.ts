@@ -40,7 +40,7 @@ app.use(
 )
 
 app.get('/api/health', (_req, res) => {
-  res.json({ ok: true, service: 'mindease-support' })
+  res.json({ ok: true, service: 'wellmind-support' })
 })
 
 app.post('/api/support', async (req, res, next) => {
@@ -68,7 +68,7 @@ app.use((err: unknown, _req: Request, res: Response, _next: NextFunction) => {
 if (!isVercel && process.env.NODE_ENV !== 'test') {
   const port = Number(process.env.PORT ?? 8788)
   app.listen(port, () => {
-    console.log(`MindEase server listening on http://localhost:${port}`)
+    console.log(`WellMind server listening on http://localhost:${port}`)
   })
 }
 

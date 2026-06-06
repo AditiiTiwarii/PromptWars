@@ -100,7 +100,7 @@ function App() {
     <main className="app-shell">
       <header className="hero">
         <p className="eyebrow">PromptWars Jaipur Challenge</p>
-        <h1>MindEase</h1>
+        <h1>WellMind</h1>
         <p className="subtitle">
           Track your mood through exam season, spot stress triggers early, and get personalized
           wellness support tailored to your check-ins.
@@ -360,7 +360,7 @@ function App() {
       </section>
 
       <footer className="footer-note">
-        MindEase is a wellness support tool, not a medical service. For emergencies, call 112.
+        WellMind is a wellness support tool, not a medical service. For emergencies, call 112.
       </footer>
     </main>
   )
